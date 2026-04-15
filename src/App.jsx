@@ -2,7 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/layout/Navbar";
 import Home from "./pages/Home";
 import Questions from "./pages/Questions";
-import Footer from "./components/layout/footer";
+import Footer from "./components/layout/Footer";
 
 function App() {
   return (
